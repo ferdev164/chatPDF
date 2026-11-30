@@ -48,7 +48,7 @@ Usuario → Streamlit → FastAPI → Multi-Model Manager
 
 ```bash
 # 1. Clonar repositorio
-git clone https://github.com/TU_USUARIO/deepPDF-backend.git
+git clone https://github.com/ferdev164/deepPDF-backend.git
 cd deepPDF-backend
 
 # 2. Crear entorno virtual
